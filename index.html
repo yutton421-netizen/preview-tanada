@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>棚田ハウス｜高島・畑の棚田の古民家</title>
+<meta name="description" content="滋賀県高島市畑、棚田の集落にある農家民宿「棚田ハウス」。昭和初期の古民家をセルフリノベーションした一棟貸しで、宿泊は1日1組限定です。味噌づくりや田植えの体験、日帰りランチも。ご予約・お問い合わせは電話かメールでどうぞ。">
+<meta name="theme-color" content="#1E3228">
+<meta property="og:title" content="棚田ハウス｜高島・畑の棚田の古民家">
+<meta property="og:description" content="高島・畑、棚田の米が麹になる家。昭和初期の古民家を一棟貸し、宿泊は1日1組限定です。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://images.unsplash.com/photo-1780715017688-a50312a5a249?q=80&amp;w=1600&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='4' fill='%231E3228'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23E8EEEA' font-family='serif'%3E棚%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Shippori+Mincho:wght@500;600&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "棚田ハウス",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "JP",
+    "addressRegion": "滋賀県",
+    "addressLocality": "高島市",
+    "streetAddress": "畑487-1"
+  },
+  "telephone": "090-4298-6309",
+  "email": "kominka@tanadahouse.com"
+}
+</script>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ---------- 変数 ---------- */
+:root {
+  /* 色：杉・水鏡・稲穂の3色と、その濃淡 */
+  --cedar: #1E3228;
+  --cedar-soft: #4A5D53;
+  --water: #E8EEEA;
+  --water-deep: #C9D5CE;
+  --rice: #DDB24E;
+  --line-light: rgba(30, 50, 40, .24);
+  --line-dark: rgba(232, 238, 234, .28);
+
+  /* フォント */
+  --font-head: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+
+  /* 文字サイズ（スマホ） */
+  --fs-logo: 56px;
+  --fs-xl: 32px;
+  --fs-l: 28px;
+  --fs-m: 26px;
+  --fs-s: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+
+  /* 余白（8の倍数） */
+  --gutter: 20px;
+  --section: 96px;
+  --edge: 56px;
+  --bar: 56px;
+
+  --radius: 2px;
+  --container: 1100px;
+  --photo-tone: saturate(.92) contrast(1.05);
+}
+@media (min-width: 768px) {
+  :root {
+    --fs-logo: 80px;
+    --fs-xl: 40px;
+    --fs-l: 40px;
+    --fs-m: 32px;
+    --fs-s: 24px;
+    --gutter: 40px;
+    --section: 120px;
+    --edge: 80px;
+  }
+}
+@media (min-width: 1024px) {
+  :root { --fs-logo: 96px; --fs-xl: 48px; --edge: 104px; }
+}
+
+/* ---------- 基本 ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--water);
+  color: var(--cedar);
+  font: 400 var(--fs-body)/1.8 var(--font-body);
+  overflow-wrap: anywhere;
+  line-break: strict;
+}
+h1, h2, h3, p, dl, dd, figure { margin: 0; }
+h2, h3 {
+  font-family: var(--font-head);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .08em;
+}
+h2 { font-size: var(--fs-l); }
+h3 { font-size: var(--fs-s); }
+a { color: inherit; }
+img { display: block; width: 100%; height: auto; filter: var(--photo-tone); }
+.phrase { display: inline-block; }
+.container { width: 100%; max-width: calc(var(--container) + var(--gutter) * 2); margin-inline: auto; padding-inline: var(--gutter); }
+.photo { overflow: hidden; background: #8FA197; border-radius: var(--radius); }
+.photo img { height: 100%; object-fit: cover; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+.label {
+  display: block;
+  margin-bottom: 16px;
+  font: 500 var(--fs-note)/1.4 var(--font-body);
+  letter-spacing: .16em;
+}
+
+/* ---------- セクション ---------- */
+.section { position: relative; padding-block: var(--section) calc(var(--section) + var(--edge)); }
+.section--light { background: var(--water); color: var(--cedar); }
+.section--dark { background: var(--cedar); color: var(--water); }
+
+/* 畦の曲線：次のセクションの色で下端を縁取る */
+.terrace {
+  position: absolute;
+  inset: auto 0 -1px;
+  z-index: 1;
+  width: 100%;
+  height: var(--edge);
+  display: block;
+  pointer-events: none;
+}
+.terrace--flip { transform: scaleX(-1); }
+.terrace--top { inset: -1px 0 auto; transform: scaleY(-1); }
+.terrace--to-light { color: var(--water); }
+.terrace--to-dark { color: var(--cedar); }
+
+/* ---------- ボタン ---------- */
+.button {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  padding: 8px 32px;
+  background: var(--rice);
+  color: var(--cedar);
+  border-radius: var(--radius);
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color .2s ease;
+}
+.button:hover { background: #E9C56E; }
+.button:focus-visible { outline-color: var(--water); }
+.section--light .button:focus-visible { outline-color: var(--cedar); }
+.button small { font-size: 14px; letter-spacing: .06em; }
+
+/* ---------- ヘッダー ---------- */
+.site-header { position: absolute; inset: 0 0 auto; z-index: 3; color: #fff; }
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+}
+.site-header a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.site-header__name { gap: 8px; font: 600 16px/1 var(--font-head); letter-spacing: .16em; }
+.site-header__name svg { width: 24px; height: 24px; }
+.site-header__tel span { border-bottom: 1px solid currentColor; padding-bottom: 2px; font-size: 14px; font-weight: 500; line-height: 1.5; }
+
+/* ---------- ファーストビュー ---------- */
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: max(100vh, 600px);
+  min-height: max(100svh, 600px);
+  padding: 72px var(--gutter) calc(var(--edge) + 16px);
+  background: #3E5347;
+  color: #fff;
+  overflow: hidden;
+}
+.hero__photo { position: absolute; inset: 0; }
+.hero__photo img { height: 100%; object-fit: cover; object-position: 46% 50%; animation: slow-zoom 20s ease-out both; }
+.hero__photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, rgba(16, 30, 23, .84) 0%, rgba(16, 30, 23, .6) 34%, rgba(16, 30, 23, 0) 56%),
+    linear-gradient(to left, rgba(16, 30, 23, .58) 0%, rgba(16, 30, 23, .42) 56%, rgba(16, 30, 23, .22) 100%);
+}
+@keyframes slow-zoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+.hero__title {
+  position: relative;
+  z-index: 2;
+  align-self: flex-end;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  writing-mode: vertical-rl;
+  font-family: var(--font-head);
+}
+.hero__name { font-size: var(--fs-logo); font-weight: 600; line-height: 1.1; letter-spacing: .1em; white-space: nowrap; }
+.hero__catch { font-size: 24px; font-weight: 500; line-height: 1.7; letter-spacing: .08em; white-space: nowrap; }
+.hero__catch span { display: block; }
+.hero__catch rt, .intro rt { font-size: .45em; letter-spacing: .1em; }
+.hero__foot { position: relative; z-index: 2; }
+.hero__sub { margin-bottom: 16px; max-width: 30em; }
+.hero__foot .button { width: 100%; }
+.hero__note { margin-top: 8px; font-size: var(--fs-note); line-height: 1.5; }
+
+/* ---------- 選ばれる理由 ---------- */
+.reasons__lead { margin-bottom: 64px; }
+.reason { display: grid; gap: 24px; }
+.reason + .reason { margin-top: 80px; }
+.reason__photo { aspect-ratio: 3 / 2; margin-right: calc(var(--gutter) * -1); border-radius: var(--radius) 0 0 var(--radius); }
+.reason:nth-of-type(even) .reason__photo { margin-right: 0; margin-left: calc(var(--gutter) * -1); border-radius: 0 var(--radius) var(--radius) 0; }
+.reason__number {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  font: 500 var(--fs-s)/1 var(--font-head);
+  letter-spacing: .08em;
+}
+.reason__number::after { content: ""; flex: 1; height: 1px; background: var(--line-light); }
+.reason h3 { margin-bottom: 16px; }
+
+/* ---------- 宿の紹介 ---------- */
+.intro { padding-top: 0; }
+.intro__wide { position: relative; height: 72vw; min-height: 320px; max-height: 720px; border-radius: 0; }
+.intro__wide img { object-position: 30% 72%; }
+.intro__wide::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, var(--cedar) 0%, rgba(30, 50, 40, 0) 40%), linear-gradient(to left, rgba(16, 30, 23, .72) 0%, rgba(16, 30, 23, 0) 36%); }
+.intro__vertical {
+  position: absolute;
+  top: calc(var(--edge) + 8px);
+  right: var(--gutter);
+  z-index: 1;
+  writing-mode: vertical-rl;
+  font: 500 var(--fs-s)/1.6 var(--font-head);
+  letter-spacing: .24em;
+  color: #fff;
+  text-shadow: 0 0 16px rgba(16, 30, 23, .8), 0 0 4px rgba(16, 30, 23, .6);
+}
+.intro__body { display: grid; gap: 40px; margin-top: 24px; }
+.intro h2 { margin-bottom: 24px; }
+.intro__text p + p { margin-top: 16px; }
+.intro__pair { display: grid; grid-template-columns: 5fr 7fr; gap: 8px; align-items: end; }
+.intro__tall { aspect-ratio: 2 / 3; }
+.intro__flat { aspect-ratio: 4 / 3; }
+.intro__caption { grid-column: 1 / -1; font-size: var(--fs-note); line-height: 1.6; color: var(--water-deep); }
+
+/* ---------- 宿泊案内 ---------- */
+.stay__grid { display: grid; gap: 40px; }
+.stay__lead p { margin-top: 24px; }
+.stay__list { border-top: 1px solid var(--line-light); }
+.stay__row { padding-block: 16px; border-bottom: 1px solid var(--line-light); }
+.stay__row dt { font: 600 18px/1.6 var(--font-head); letter-spacing: .08em; }
+.actions { display: grid; gap: 16px; margin-top: 40px; }
+
+/* ---------- アクセス ---------- */
+.access__grid { display: grid; gap: 40px; }
+.access h2 { margin-bottom: 24px; }
+.access__list div { padding-block: 16px; border-top: 1px solid var(--line-dark); }
+.access__list dt { font-size: 14px; color: var(--water-deep); }
+.access__list a, .text-link { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 4px; }
+.access__tel { font: 600 var(--fs-m)/1.4 var(--font-head); letter-spacing: .04em; }
+.access__map { height: 360px; background: #35493E; border-radius: var(--radius); overflow: hidden; }
+.access__map iframe { display: block; width: 100%; height: 100%; border: 0; }
+
+/* ---------- よくある質問 ---------- */
+.faq__grid { display: grid; gap: 40px; }
+.faq__list { border-top: 1px solid var(--line-light); }
+.faq__item { border-bottom: 1px solid var(--line-light); }
+.faq__item h3 { font-size: 18px; letter-spacing: .04em; }
+.faq__button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  min-height: 72px;
+  padding: 16px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.faq__mark { position: relative; flex: none; width: 16px; height: 16px; display: none; }
+.js .faq__mark { display: block; }
+.faq__mark::before, .faq__mark::after { content: ""; position: absolute; inset: 7.5px 0 auto; height: 1px; background: currentColor; transition: transform .3s ease; }
+.faq__mark::after { transform: rotate(90deg); }
+.faq__button[aria-expanded="true"] .faq__mark::after { transform: rotate(0); }
+.faq__panel { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .3s ease, visibility .3s; }
+.faq__panel > div { overflow: hidden; }
+.faq__panel p { padding-bottom: 24px; }
+.faq__item.is-closed .faq__panel { grid-template-rows: 0fr; visibility: hidden; }
+
+.faq { padding-bottom: var(--section); }
+
+/* ---------- 最終CTA ---------- */
+.closing { position: relative; background: #2B4035; color: #fff; overflow: hidden; }
+.closing__photo { position: absolute; inset: 0; }
+.closing__photo img { height: 100%; object-fit: cover; object-position: 50% 70%; }
+.closing__photo::after { content: ""; position: absolute; inset: 0; background: rgba(16, 30, 23, .68); }
+.closing__inner { position: relative; z-index: 2; padding-block: calc(var(--section) + var(--edge)) calc(var(--section) + var(--edge)); text-align: center; }
+.closing h2 { font-size: var(--fs-xl); line-height: 1.6; }
+.closing__text { margin-top: 24px; }
+.closing .actions { max-width: 720px; margin-inline: auto; }
+
+/* ---------- フッター ---------- */
+.site-footer { background: var(--cedar); color: var(--water); padding-block: 24px 40px; }
+.site-footer__name { font: 600 var(--fs-s)/1.4 var(--font-head); letter-spacing: .16em; }
+.site-footer address { margin-top: 16px; font-style: normal; }
+.site-footer address a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 4px; }
+.site-footer__about { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line-dark); font-size: 14px; }
+.site-footer__trial { margin-top: 8px; font-size: 11px; line-height: 1.7; color: #A9B9B0; }
+
+/* ---------- スマホ固定バー ---------- */
+.call-bar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 10;
+  background: var(--rice);
+  color: var(--cedar);
+  border-top: 1px solid var(--cedar);
+  padding-bottom: env(safe-area-inset-bottom);
+  visibility: hidden;
+  transform: translateY(100%);
+  transition: transform .3s ease, visibility .3s;
+}
+.call-bar.is-visible { visibility: visible; transform: none; }
+.call-bar a { display: flex; align-items: center; justify-content: center; gap: 8px; height: var(--bar); font-weight: 500; text-decoration: none; }
+.call-bar a:focus-visible { outline-offset: -8px; }
+.call-bar svg { width: 20px; height: 20px; }
+@media (max-width: 767px) {
+  body { padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); background: var(--cedar); }
+}
+
+/* ---------- フェードイン ---------- */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; transition-delay: calc(var(--order, 0) * .1s); }
+.js .reveal.is-shown { opacity: 1; transform: none; }
+
+/* ---------- 768px以上 ---------- */
+@media (min-width: 768px) {
+  .call-bar { display: none; }
+
+  .site-header__inner { min-height: 88px; }
+  .site-header__name { font-size: 18px; }
+  .site-header__tel span { font-size: 16px; }
+
+  .hero { min-height: max(100vh, 680px); min-height: max(100svh, 680px); padding-top: 104px; }
+  .hero__photo img { object-position: 50% 62%; }
+  .hero__photo::after {
+    background:
+      radial-gradient(ellipse 62% 78% at 8% 100%, rgba(16, 30, 23, .9) 0%, rgba(16, 30, 23, .66) 48%, rgba(16, 30, 23, 0) 100%),
+      linear-gradient(to left, rgba(16, 30, 23, .74) 0%, rgba(16, 30, 23, .5) 30%, rgba(16, 30, 23, 0) 62%),
+      linear-gradient(to bottom, rgba(16, 30, 23, .46) 0%, rgba(16, 30, 23, 0) 24%);
+  }
+  .hero__title { gap: 32px; margin-right: 2vw; }
+  .hero__catch { font-size: 32px; }
+  .hero__foot { position: absolute; left: var(--gutter); bottom: calc(var(--edge) + 24px); max-width: 440px; }
+  .hero__sub { margin-bottom: 24px; }
+  .hero__foot .button { width: auto; }
+  .hero__note { margin-top: 16px; }
+
+  .reasons__lead { margin-bottom: 96px; }
+  .reason { grid-template-columns: 7fr 5fr; gap: 40px; align-items: end; }
+  .reason:nth-of-type(even) { grid-template-columns: 5fr 7fr; }
+  .reason:nth-of-type(even) .reason__photo { order: 2; }
+  .reason + .reason { margin-top: 96px; }
+  .reason__photo, .reason:nth-of-type(even) .reason__photo { margin-inline: 0; border-radius: var(--radius); }
+
+  .intro__wide { height: 64vw; }
+  .intro__body { margin-top: 40px; }
+  .intro__pair { gap: 16px; }
+
+  .stay__row { display: grid; grid-template-columns: 11em 1fr; gap: 16px; padding-block: 24px; }
+  .actions { grid-template-columns: 1fr 1fr; }
+
+  .access__map { height: 480px; }
+
+  .faq__item h3 { font-size: 20px; }
+  .faq__button { min-height: 88px; }
+
+  .site-footer__inner { display: grid; grid-template-columns: 1fr 1fr; column-gap: 64px; }
+  .site-footer address { margin-top: 0; }
+  .site-footer__about, .site-footer__trial { grid-column: 1 / -1; }
+}
+
+/* ---------- 1024px以上 ---------- */
+@media (min-width: 1024px) {
+  .hero__catch { font-size: 40px; }
+  .hero__title { margin-right: 6vw; }
+  .hero__foot { left: max(var(--gutter), calc((100vw - var(--container)) / 2)); }
+  .reason, .reason:nth-of-type(even) { gap: 64px; }
+  .intro__body { grid-template-columns: 5fr 7fr; gap: 64px; align-items: start; }
+  .stay__grid, .access__grid, .faq__grid { grid-template-columns: 5fr 7fr; gap: 64px; }
+  .stay__grid .actions { grid-column: 1 / -1; margin-top: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- 畦の曲線（各セクションの境目で共用） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="terrace" viewBox="0 0 1440 104" preserveAspectRatio="none">
+    <path fill="currentColor" opacity=".22" d="M0 34C150 8 290 2 470 20s300 46 500 30S1290 6 1440 18V104H0Z"/>
+    <path fill="currentColor" opacity=".42" d="M0 58C190 30 330 28 520 46s330 38 520 22 280-34 400-24V104H0Z"/>
+    <path fill="currentColor" d="M0 84C210 56 380 56 580 72s340 26 520 12 230-24 340-14V104H0Z"/>
+  </symbol>
+</svg>
+
+<!-- ========== ヘッダー ========== -->
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__name" href="#top" aria-label="棚田ハウス ページの先頭へ">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 9c5-4 9-3 12-1s5 2 8 0M2 14c5-4 9-3 12-1s5 2 8 0M2 19c5-4 9-3 12-1s5 2 8 0"/></svg>
+      棚田ハウス
+    </a>
+    <a class="site-header__tel" href="tel:09042986309"><span>電話する</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ========== ファーストビュー ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__photo">
+      <img
+        src="https://images.unsplash.com/photo-1780715017688-a50312a5a249?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1780715017688-a50312a5a249?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1780715017688-a50312a5a249?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(max-width: 767px) 180vw, 100vw"
+        width="1600" height="1200" loading="eager" fetchpriority="high"
+        alt="水を張った棚田が山あいに幾重にも連なる、初夏の里山"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1774285311895-26a7b05ae139?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="hero__title">
+      <h1 class="hero__name">棚田ハウス</h1>
+      <p class="hero__catch"><span>高島・<ruby>畑<rp>（</rp><rt>はた</rt><rp>）</rp></ruby>、</span><span>棚田の米が麹になる家。</span></p>
+    </div>
+    <div class="hero__foot">
+      <p class="hero__sub">昭和初期の古民家をセルフリノベーションした、棚田の集落の一棟貸し。宿泊は1日1組限定です。</p>
+      <a class="button" href="tel:09042986309">電話で予約・問い合わせる<small>090-4298-6309</small></a>
+      <p class="hero__note">写真は棚田の風景のイメージです</p>
+    </div>
+    <svg class="terrace terrace--to-light" aria-hidden="true"><use href="#terrace"/></svg>
+  </section>
+
+  <!-- ========== 選ばれる理由 ========== -->
+  <section class="section section--light reasons" id="reason">
+    <div class="container">
+      <div class="reasons__lead reveal">
+        <span class="label" lang="en">REASON</span>
+        <h2><span class="phrase">1日1組。</span><span class="phrase">家ごと借りて、</span><br><span class="phrase">棚田の暮らしに</span><span class="phrase">混ざる。</span></h2>
+      </div>
+
+      <article class="reason">
+        <div class="photo reason__photo reveal">
+          <img
+            src="https://images.unsplash.com/photo-1669612803668-2b2a770f9890?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+            srcset="https://images.unsplash.com/photo-1669612803668-2b2a770f9890?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1669612803668-2b2a770f9890?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+            sizes="(max-width: 767px) 95vw, 620px"
+            width="1200" height="1800" loading="lazy" style="object-position:50% 74%"
+            alt="黒い火鉢と座卓が置かれ、障子の向こうに庭木が見える古民家の座敷"
+            onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1759310707411-16e8c590b99a?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+        </div>
+        <div class="reveal" style="--order:1">
+          <p class="reason__number">01</p>
+          <h3><span class="phrase">昭和初期の家を、</span><span class="phrase">まるごと1組で。</span></h3>
+          <p>昭和初期に建てられた古民家を、セルフリノベーションした宿です。お貸しするのは、一棟まるごと。ほかの宿泊のお客様と重なることはありません。</p>
+        </div>
+      </article>
+
+      <article class="reason">
+        <div class="photo reason__photo reveal">
+          <img
+            src="https://images.unsplash.com/photo-1680137248903-7af5d51a3350?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+            srcset="https://images.unsplash.com/photo-1680137248903-7af5d51a3350?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1680137248903-7af5d51a3350?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+            sizes="(max-width: 767px) 95vw, 620px"
+            width="1200" height="800" loading="lazy"
+            alt="古い木の食卓に置かれた、山菜と豆腐の味噌汁が入った木の椀"
+            onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1728895604559-a4e16081504e?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+        </div>
+        <div class="reveal" style="--order:1">
+          <p class="reason__number">02</p>
+          <h3><span class="phrase">麹から仕立てる、</span><span class="phrase">発酵料理人の宿。</span></h3>
+          <p>宿主の橋本昌子は、発酵料理人です。棚田のコシヒカリから、自家麹を仕立てています。味噌やジャムなど、宿のオリジナル商品もあります。</p>
+        </div>
+      </article>
+
+      <article class="reason">
+        <div class="photo reason__photo reveal">
+          <img
+            src="https://images.unsplash.com/photo-1624243478208-268e3b0af65b?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+            srcset="https://images.unsplash.com/photo-1624243478208-268e3b0af65b?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1624243478208-268e3b0af65b?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+            sizes="(max-width: 767px) 95vw, 620px"
+            width="1200" height="825" loading="lazy"
+            alt="枝に実ったブルーベリーを、指先で摘み取ろうとする手元"
+            onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1663991693528-48c60f172d55?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+        </div>
+        <div class="reveal" style="--order:1">
+          <p class="reason__number">03</p>
+          <h3><span class="phrase">田植えも味噌も、</span><span class="phrase">自分の手で。</span></h3>
+          <p>味噌づくり、棚田の田植え、ブルーベリー摘み取り。摘み菜料理やジャムづくりも体験できます。日帰りランチのご利用もできます。</p>
+        </div>
+      </article>
+    </div>
+    <svg class="terrace terrace--flip terrace--to-dark" aria-hidden="true"><use href="#terrace"/></svg>
+  </section>
+
+  <!-- ========== 宿の紹介 ========== -->
+  <section class="section section--dark intro" id="house">
+    <div class="photo intro__wide">
+      <img
+        src="https://images.unsplash.com/photo-1774304233896-62d078d03673?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1774304233896-62d078d03673?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1774304233896-62d078d03673?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="100vw"
+        width="1600" height="1200" loading="lazy"
+        alt="山と杉林を背に、段々の田のあいだに民家が寄り添う集落"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1774285311895-26a7b05ae139?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+      <p class="intro__vertical" aria-hidden="true">棚田と、発酵と。</p>
+    </div>
+    <div class="container intro__body">
+      <div class="intro__text reveal">
+        <span class="label" lang="en">HOUSE</span>
+        <h2><span class="phrase">棚田を守る人が、</span><span class="phrase">泊めてくれる。</span></h2>
+        <p>棚田ハウスがあるのは、高島市<ruby>畑<rp>（</rp><rt>はた</rt><rp>）</rp></ruby>の棚田の集落です。田の段に沿う暮らしの中に、昭和初期の古民家が建っています。</p>
+        <p>宿主の橋本は、畑の棚田保全「せぎなお会」の主宰です。田を守ることと人を泊めることが、ここではひと続きです。</p>
+      </div>
+      <div class="intro__pair">
+        <div class="photo intro__tall reveal" style="--order:1">
+          <img
+            src="https://images.unsplash.com/photo-1759310707411-16e8c590b99a?q=80&amp;w=800&amp;auto=format&amp;fit=crop"
+            width="800" height="1202" loading="lazy"
+            alt="格子窓から光が差し込む、古い日本家屋の板張りの廊下"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1669612803668-2b2a770f9890?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+        </div>
+        <div class="photo intro__flat reveal" style="--order:2">
+          <img
+            src="https://images.unsplash.com/photo-1663991693528-48c60f172d55?q=80&amp;w=800&amp;auto=format&amp;fit=crop"
+            width="800" height="533" loading="lazy"
+            alt="朝の光を受けて穂を伸ばす、田んぼの青い稲"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1728895604559-a4e16081504e?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+        </div>
+        <p class="intro__caption">集落・室内・料理・体験の写真は、いずれもイメージです。実際の建物や部屋とは異なります。</p>
+      </div>
+    </div>
+    <svg class="terrace terrace--to-light" aria-hidden="true"><use href="#terrace"/></svg>
+  </section>
+
+  <!-- ========== 宿泊案内 ========== -->
+  <section class="section section--light stay" id="stay">
+    <div class="container stay__grid">
+      <div class="stay__lead reveal">
+        <span class="label" lang="en">STAY</span>
+        <h2><span class="phrase">日取りも料金も、</span><span class="phrase">まず話して決める。</span></h2>
+        <p>ご予約は、宿への電話とメールで承ります。泊まりたい日や、やってみたい体験をお聞かせください。</p>
+      </div>
+      <dl class="stay__list reveal" style="--order:1">
+        <div class="stay__row"><dt>宿泊</dt><dd>古民家の一棟貸し。1日1組限定です。</dd></div>
+        <div class="stay__row"><dt>料金</dt><dd>お問い合わせください。</dd></div>
+        <div class="stay__row"><dt>到着・出発の時間</dt><dd>ご予約のときにご案内します。</dd></div>
+        <div class="stay__row"><dt>体験・日帰りランチ</dt><dd>内容や時期は、お問い合わせください。</dd></div>
+        <div class="stay__row"><dt>味噌・ジャム</dt><dd>オリジナル商品として販売しています。</dd></div>
+      </dl>
+      <div class="actions reveal">
+        <a class="button" href="tel:09042986309">電話で予約・問い合わせる<small>090-4298-6309</small></a>
+        <a class="button" href="mailto:kominka@tanadahouse.com">メールで問い合わせる<small>kominka@tanadahouse.com</small></a>
+      </div>
+    </div>
+    <svg class="terrace terrace--flip terrace--to-dark" aria-hidden="true"><use href="#terrace"/></svg>
+  </section>
+
+  <!-- ========== アクセス ========== -->
+  <section class="section section--dark access" id="access">
+    <div class="container access__grid">
+      <div class="reveal">
+        <span class="label" lang="en">ACCESS</span>
+        <h2><span class="phrase">目指すのは、</span><span class="phrase">高島市畑の棚田。</span></h2>
+        <dl class="access__list">
+          <div><dt>所在地</dt><dd>滋賀県高島市畑487-1</dd></div>
+          <div><dt>電話番号</dt><dd><a class="access__tel" href="tel:09042986309">090-4298-6309</a></dd></div>
+        </dl>
+        <a class="text-link" href="https://maps.google.com/maps?q=%E6%BB%8B%E8%B3%80%E7%9C%8C%E9%AB%98%E5%B3%B6%E5%B8%82%E7%95%91487-1" target="_blank" rel="noopener">Googleマップで道順を見る</a>
+      </div>
+      <div class="access__map">
+        <iframe src="https://maps.google.com/maps?q=%E6%BB%8B%E8%B3%80%E7%9C%8C%E9%AB%98%E5%B3%B6%E5%B8%82%E7%95%91487-1&amp;output=embed" title="棚田ハウス（滋賀県高島市畑487-1）の地図" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+    <svg class="terrace terrace--to-light" aria-hidden="true"><use href="#terrace"/></svg>
+  </section>
+
+  <!-- ========== よくある質問 ========== -->
+  <section class="section section--light faq" id="faq">
+    <div class="container faq__grid">
+      <div class="reveal">
+        <span class="label" lang="en">Q&amp;A</span>
+        <h2><span class="phrase">電話の前に、</span><span class="phrase">気になることを</span><span class="phrase">3つ。</span></h2>
+      </div>
+      <div class="faq__list reveal" style="--order:1">
+        <div class="faq__item">
+          <h3><button class="faq__button" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-q1">予約はどうすればよいですか？<span class="faq__mark" aria-hidden="true"></span></button></h3>
+          <div class="faq__panel" id="faq-1" role="region" aria-labelledby="faq-q1"><div><p>お電話かメールで、直接ご連絡ください。日程や体験のご希望を、宿とじかに相談できるためです。</p></div></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__button" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-q2">1日に何組まで泊まれますか？<span class="faq__mark" aria-hidden="true"></span></button></h3>
+          <div class="faq__panel" id="faq-2" role="region" aria-labelledby="faq-q2"><div><p>1日1組だけです。古民家を一棟まるごとお貸しする宿だからです。</p></div></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__button" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-q3">宿泊しなくても利用できますか？<span class="faq__mark" aria-hidden="true"></span></button></h3>
+          <div class="faq__panel" id="faq-3" role="region" aria-labelledby="faq-q3"><div><p>ご利用いただけます。日帰りランチや、味噌づくりなどの体験があるためです。内容は事前にお問い合わせください。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 最終CTA ========== -->
+  <section class="closing" id="contact">
+    <div class="closing__photo">
+      <img
+        src="https://images.unsplash.com/photo-1774285311895-26a7b05ae139?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1774285311895-26a7b05ae139?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1774285311895-26a7b05ae139?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="100vw"
+        width="1600" height="1200" loading="lazy"
+        alt="杉林に挟まれ、石垣の段が山すそまで続く棚田"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1774304233896-62d078d03673?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <svg class="terrace terrace--top terrace--to-light" aria-hidden="true"><use href="#terrace"/></svg>
+    <div class="container closing__inner">
+      <h2 class="reveal"><span class="phrase">高島・畑、</span><br><span class="phrase">棚田の米が</span><span class="phrase">麹になる家。</span></h2>
+      <p class="closing__text reveal" style="--order:1">泊まる日のこと、体験のこと。棚田ハウスへ直接お聞かせください。</p>
+      <div class="actions reveal" style="--order:2">
+        <a class="button" href="tel:09042986309">電話で予約・問い合わせる<small>090-4298-6309</small></a>
+        <a class="button" href="mailto:kominka@tanadahouse.com">メールで問い合わせる<small>kominka@tanadahouse.com</small></a>
+      </div>
+    </div>
+    <svg class="terrace terrace--flip terrace--to-dark" aria-hidden="true"><use href="#terrace"/></svg>
+  </section>
+
+</main>
+
+<!-- ========== フッター ========== -->
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p class="site-footer__name">棚田ハウス</p>
+    <address>
+      滋賀県高島市畑487-1<br>
+      電話 <a href="tel:09042986309">090-4298-6309</a><br>
+      メール <a href="mailto:kominka@tanadahouse.com">kominka@tanadahouse.com</a>
+    </address>
+    <p class="site-footer__about">このサイトは棚田ハウスの紹介ページです。</p>
+    <p class="site-footer__trial">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- ========== スマホ固定バー ========== -->
+<div class="call-bar" id="call-bar">
+  <a href="tel:09042986309">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.250.2 2.450.57 3.570a1 1 0 0 1-.25 1Z"/></svg>
+    電話する
+  </a>
+</div>
+
+<script>
+(function () {
+  // よくある質問の開閉
+  document.querySelectorAll('.faq__button').forEach(function (button) {
+    var item = button.closest('.faq__item');
+    item.classList.toggle('is-closed', button.getAttribute('aria-expanded') !== 'true');
+    button.addEventListener('click', function () {
+      var closed = item.classList.toggle('is-closed');
+      button.setAttribute('aria-expanded', String(!closed));
+    });
+  });
+
+  var reveals = document.querySelectorAll('.reveal');
+  var bar = document.getElementById('call-bar');
+
+  if (!('IntersectionObserver' in window)) {
+    reveals.forEach(function (el) { el.classList.add('is-shown'); });
+    bar.classList.add('is-visible');
+    return;
+  }
+
+  // スクロールに合わせたフェードイン
+  var fade = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-shown');
+        fade.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  reveals.forEach(function (el) { fade.observe(el); });
+
+  // 固定バーはファーストビューを過ぎてから表示
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[0].isIntersecting);
+  }).observe(document.getElementById('hero'));
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
